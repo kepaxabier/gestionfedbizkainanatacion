@@ -1,0 +1,5 @@
+{
+  "name": "Sistema Integral FBN/BIF",
+  "description": "Plataforma de gestión integral para la Federación Bizkaina de Natación. Incluye gestión de árbitros, calendario multideporte y algoritmos de asignación inteligente asistidos por IA.",
+  "requestFramePermissions": []
+}
